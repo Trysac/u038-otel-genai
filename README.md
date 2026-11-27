@@ -1,7 +1,6 @@
 # otel-genai
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-otel-genai)](https://pypi.org/project/trysac-otel-genai/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-otel-genai)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u038-otel-genai/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u038-otel-genai/actions/workflows/ci.yml)
 
 OpenTelemetry spans and metrics following the GenAI semantic conventions (v1.37.0) for LLM calls and tool executions. The only runtime dependency is `opentelemetry-api`.
@@ -12,10 +11,12 @@ Teams instrument LLM calls with ad-hoc span names and attributes, so traces from
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-otel-genai
+pip install "git+https://github.com/Trysac/u038-otel-genai"
 # or
-uv add trysac-otel-genai
+uv add "git+https://github.com/Trysac/u038-otel-genai"
 ```
 
 Requires Python 3.10 or newer. The import name is `otel_genai`. The SDK (`opentelemetry-sdk`) is never imported; without an SDK the default no-op tracer and meter are used.
